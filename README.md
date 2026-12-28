@@ -183,6 +183,6 @@ interests:
 
 ---
 
-<p align="center">
+<a align="center" href="https://sonaruisuge.github.io">
   <img src="./sources/footer-pixel.svg" alt="Thanks for visiting - press start to continue" width="100%" />
-</p>
+</a>
